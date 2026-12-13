@@ -1,7 +1,7 @@
 # Boeing mi, Airbus mu? FAA Servis Güçlüğü Raporlarıyla (2020-2026) Dar ve Geniş Gövde Arıza Riskinin Karşılaştırılması
 
-**Veri:** FAA Service Difficulty Reporting System (SDRS), 01.01.2020 – 15.09.2026
-**Kapsam:** ABD'de tescilli Boeing ve Airbus jetleri, 306.764 rapor, 7.253 uçak, 34.679 uçak-yılı
+**Veri:** FAA Service Difficulty Reporting System (SDRS), 01.01.2020 – 15.09.2026\
+**Kapsam:** ABD'de tescilli Boeing ve Airbus jetleri, 306.764 rapor, 7.253 uçak, 34.679 uçak-yılı\
 **Kod ve tekrar üretilebilirlik:** `src/`, `run_all.sh`; tüm adımlar için `INSTRUCTION.md`
 
 ---
