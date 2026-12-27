@@ -141,7 +141,7 @@ Table numbers refer to the current paper draft (main text 1-3, appendix E1-E13).
 
 | Paper item | Script | Result files |
 |---|---|---|
-| Table 1 (panel) | `y4_panel.py`, `y5_models.py` | `y_unknown_yas_eksik_pay_*`; raw rates `y02_*` are written when `y5_models.py` runs |
+| Table 1 (panel) | `y4_panel.py`, `y5_models.py` | `y_unknown_yas_eksik_pay_*`; raw rates in `y02_*` |
 | Table 2 (737 NG / A320ceo by operator) | `z_A.py`, `b_2_modeller.py`, `t_1_t100.py` | `z_A_*`, `b_a3_*`, `t_modeller.csv` |
 | Table 3 (narrow-body pool, denominators) | `y5_models.py`, `z_C.py`, `b_2_modeller.py`, `t_1_t100.py` | `y_modeller_MERKEZ`, `z_C_*`, `b_a1*`, `b_a4_*`, `t_modeller.csv` |
 | E1 (737 NG rates by operator) | no separate script; grouped from `y_panel_MERKEZ.parquet` | - |
@@ -166,7 +166,7 @@ Python 3.13.0, pandas 3.1.2, numpy 2.5.5, scipy 1.18.1, statsmodels 0.15.0, pats
 
 - Raw SDR files, registry dumps and BTS zip files are not in the repository.
 - The `y_*` intermediate files other than the panels are not included, so `b_1`, `b_3`, `b_4`, `t_*`, `y6`, `z_E` and most checks need the full run.
-- `z_A.py` and `b_2_modeller.py` were rerun from `data/derived/` on 27 December 2026 and gave the same model tables. The other scripts were not rerun from this package.
+- On 27 December 2026, `z_A.py`, `z_B.py`, `z_D.py`, `b_2_modeller.py` and the main scenario of `y5_models.py` and `y5b_looo_yolcu.py` were rerun from `data/derived/` and gave the same model tables. The other scripts were not rerun from this package.
 - `figures/make_figures.py` draws the four paper figures. Use `--data-root ..` when the clone is named `yeni`.
 - The download scripts depend on the current BTS web pages and use `curl -k` (no certificate check).
 - The owner name column was removed from `y_faa_audit_gen_celiski.csv`.
