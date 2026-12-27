@@ -1,0 +1,11 @@
+test,ad,sonuc,ayrinti
+1,"Eski kodla 306.764 SDR, 7.253 ucak, 34.679 ucak-yili",GECTI,"SDR 306,764; ucak (uretici,tescil) 7,253; ucak-yili 34,679.4 (W/base, kod degistirilmeden)"
+2,Ham 767/787: 647/36 ve 223/27; makaledeki 642/218 farki,KALDI,"ham tescil sayilari ve bicim sorunlari asagidaki tabloda; 787 sayilari tutuyor, 767 tutmuyor"
+3,Kabul+duzeltilen+dislanan toplami = mukerrersiz baslangic,GECTI,"A 304,149 + C 1,485 + Q 519 + X 1,454 = 307,607 (baslangic 307.607)"
+4,Her kabul edilen SDR tam bir ucak ve gecerli doneme bagli,GECTI,"305,634 SDR; aircraft_id/rid dolu ve tekil kontrol no: True; tarih donem icinde ve kayit ayni ucaga ait: True"
+5,Ayni aircraft_id ve gun icin mukerrer exposure sifir,GECTI,"bagimsiz gun-bitmap toplami vs panel gunleri: ALT 15,456,168 / 15,456,168; MERKEZ 16,103,138 / 16,103,138; UST 18,282,060 / 18,282,060"
+6,"Tam yil w=1, tam 2026 w=258/365",GECTI,"ALT: max w 2020-2025 = 1-1, 2026 = 0.706849 (258/365 = 0.706849); MERKEZ: max w 2020-2025 = 1-1, 2026 = 0.706849 (258/365 = 0.706849); UST: max w 2020-2025 = 1-1, 2026 = 0.706849 (258/365 = 0.706849)"
+7,SDR tablosu bosaltilinca panel ucak-yili degismemeli,KALDI,"ALT: SDR bos 38,258.6 vs SDR'li 42,313.3 ucak-yili (FARKLI); MERKEZ: SDR bos 43,798.7 vs SDR'li 44,083.3 ucak-yili (FARKLI); UST: SDR bos 50,047.2 vs SDR'li 50,047.2 ucak-yili (ayni) | ALT ve MERKEZ baslangici ilk SDR tarihini kullandigi icin (karar 3, sartnamenin 7. maddesiyle celisir) fark BEKLENEN; UST degismez"
+8,Her ureticide ALT exposure <= UST,GECTI,"Boeing: ALT 27,699.4 <= MERKEZ 28,909.6 <= UST 33,195.6; Airbus: ALT 14,613.9 <= MERKEZ 15,173.7 <= UST 16,851.6"
+9,ata_group ile makaledeki ATA 21-49 ve 71-80 tanimi uyusmazligini raporla,GECTI,"raporlandi: eski n_fail 124,008 vs makale tanimi 123,911; uyusmayan 97 (eski fazla) / 0 (eski eksik). Olay tanimi degistirilmedi (karar 1). UYUSMAZLIK VAR"
+10,Yakinsamayan/gecersiz GA veren model BASARISIZ isaretlenir,GECTI,toplam 544 model; BASARISIZ isaretli 1; TAMAM ama gecersiz GA 0

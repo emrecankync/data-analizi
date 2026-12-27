@@ -1,0 +1,9 @@
+senaryo,analiz,sonuc,deger,karar,not_
+UST,A5 genis (ek),n_disr,4.820228900401857,ZAYIFLADI,"genis, B-43 isletmeci: tum 1.247 [1.086-1.433], Delta'siz 1.308 [1.057-1.618]"
+UST,"A5 genis (birincil, n_fail karar)",n_fail,11.669663449432422,ZAYIFLADI,"genis, B-43 isletmeci: tum 1.610 [1.464-1.772], Delta'siz 1.423 [1.232-1.643]"
+UST,A5 genis (ek),n_disr,3.950279092897535,CURUDU,"genis, panel isletmeci (duyarlilik): tum 1.246 [1.085-1.430], Delta'siz 1.295 [1.047-1.601]"
+UST,A5 genis (ek),n_fail,11.372847309864941,ZAYIFLADI,"genis, panel isletmeci (duyarlilik): tum 1.620 [1.474-1.780], Delta'siz 1.435 [1.246-1.654]"
+UST,A5 kargo (tum govde),n_disr,7.910188006764141,ZAYIFLADI,"once 1.393 [1.162-1.670], sonra 1.283 [1.064-1.547]"
+UST,A5 kargo (tum govde),n_fail,0.051161954191847325,AYAKTA,"once 1.431 [1.240-1.651], sonra 1.430 [1.234-1.657]"
+UST,A5 kargo genis govde,n_disr,9.043001082645286,ZAYIFLADI,"once 1.176 [0.915-1.511], sonra 1.282 [0.995-1.652]"
+UST,A5 kargo genis govde,n_fail,6.860184432945071,ZAYIFLADI,"once 1.369 [1.121-1.673], sonra 1.463 [1.208-1.772]"

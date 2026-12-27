@@ -1,0 +1,13 @@
+senaryo,govde,sonuc,n_cikarma,basarisiz,IRR_min,IRR_max,GA_alt_min,GA_ust_max,hepsi_GA_1i_icerir,hepsi_GA_alt_gt1
+ALT,Dar,n_disr,27,0,0.840 (-DALA),1.130 (-CALA),0.779,1.219,False,False
+ALT,Dar,n_fail,27,1,0.803 (-AALA),1.069 (-ASAA),0.754,1.112,False,False
+ALT,Genis,n_disr,23,0,1.073 (-FDEA),1.464 (-AALA),0.91,1.662,False,False
+ALT,Genis,n_fail,23,0,1.023 (-DALA),1.668 (-AALA),0.857,1.828,False,False
+MERKEZ,Dar,n_disr,27,0,0.835 (-DALA),1.140 (-CALA),0.775,1.23,False,False
+MERKEZ,Dar,n_fail,27,0,0.811 (-AALA),1.084 (-ASAA),0.76,1.128,False,False
+MERKEZ,Genis,n_disr,23,0,1.076 (-DALA),1.461 (-AALA),0.89,1.66,False,False
+MERKEZ,Genis,n_fail,23,0,1.010 (-DALA),1.663 (-AALA),0.847,1.825,False,False
+UST,Dar,n_disr,28,0,0.835 (-DALA),1.145 (-CALA),0.775,1.235,False,False
+UST,Dar,n_fail,28,0,0.812 (-AALA),1.083 (-ASAA),0.761,1.127,False,False
+UST,Genis,n_disr,24,0,1.072 (-DALA),1.456 (-AALA),0.886,1.657,False,False
+UST,Genis,n_fail,24,0,1.017 (-DALA),1.664 (-AALA),0.852,1.833,False,False

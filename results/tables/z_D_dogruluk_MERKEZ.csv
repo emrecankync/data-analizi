@@ -1,0 +1,16 @@
+yontem,govde,uretici,satir,kapsam,kapsam_pay,dogru,dogruluk
+i. en yakin baska SDR yili (ayni tescil donemi),Dar,Airbus,10053.0,9842.0,97.901,9784.0,99.411
+i. en yakin baska SDR yili (ayni tescil donemi),Dar,Boeing,16103.0,15819.0,98.236,15746.0,99.539
+i. en yakin baska SDR yili (ayni tescil donemi),Genis,Airbus,1553.0,1522.0,98.004,1494.0,98.16
+i. en yakin baska SDR yili (ayni tescil donemi),Genis,Boeing,5446.0,5317.0,97.631,5186.0,97.536
+i. en yakin baska SDR yili (ayni tescil donemi),Tum,Tum,33155.0,32500.0,98.024,32210.0,99.108
+ii. tescil sahibi adi,Dar,Airbus,10053.0,5682.0,56.52,5627.0,99.032
+ii. tescil sahibi adi,Dar,Boeing,16103.0,12800.0,79.488,12766.0,99.734
+ii. tescil sahibi adi,Genis,Airbus,1553.0,1309.0,84.288,1261.0,96.333
+ii. tescil sahibi adi,Genis,Boeing,5446.0,3907.0,71.741,3869.0,99.027
+ii. tescil sahibi adi,Tum,Tum,33155.0,23698.0,71.476,23523.0,99.262
+"birlesik (i, yoksa ii)",Dar,Airbus,10053.0,9910.0,98.578,9852.0,99.415
+"birlesik (i, yoksa ii)",Dar,Boeing,16103.0,15979.0,99.23,15895.0,99.474
+"birlesik (i, yoksa ii)",Genis,Airbus,1553.0,1532.0,98.648,1504.0,98.172
+"birlesik (i, yoksa ii)",Genis,Boeing,5446.0,5360.0,98.421,5228.0,97.537
+"birlesik (i, yoksa ii)",Tum,Tum,33155.0,32781.0,98.872,32479.0,99.079

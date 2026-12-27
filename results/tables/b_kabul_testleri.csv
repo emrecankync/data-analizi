@@ -1,0 +1,33 @@
+senaryo,test,deger,gecti
+UST,"H ortak orneginde dislanan etkin ucak-ay (Dar, blok bos)",5.0,
+UST,mukerrer ucak-gun,0.0,True
+UST,ucak-yil W > 1,0.0,True
+UST,cogaltilmis SDR (kimlik),0.0,True
+UST,model satiri - etkin ay n_all farki,0.0,True
+UST,olay tablosu - panel n_all farki,0.0,True
+UST,model satiri - etkin ay n_disr farki,0.0,True
+UST,olay tablosu - panel n_disr farki,0.0,True
+UST,model satiri - etkin ay n_fail farki,0.0,True
+UST,olay tablosu - panel n_fail farki,0.0,True
+UST,negatif maruziyet,0.0,True
+UST,divert > kalkis (ucak-ay),0.0,True
+UST,eslestirme kaynakli ucus sayim farki,0.0,True
+UST,ay paneli - model satiri ucus farki,0.0,True
+UST,A1 satirlarinda sifir maruziyet (W/D/M),0.0,True
+UST,A1 W/D/M satir ve olay toplami birebir (farkli kombinasyon sayisi),1.0,True
+MERKEZ,"H ortak orneginde dislanan etkin ucak-ay (Dar, blok bos)",5.0,
+MERKEZ,mukerrer ucak-gun,0.0,True
+MERKEZ,ucak-yil W > 1,0.0,True
+MERKEZ,cogaltilmis SDR (kimlik),0.0,True
+MERKEZ,model satiri - etkin ay n_all farki,0.0,True
+MERKEZ,olay tablosu - panel n_all farki,0.0,True
+MERKEZ,model satiri - etkin ay n_disr farki,0.0,True
+MERKEZ,olay tablosu - panel n_disr farki,0.0,True
+MERKEZ,model satiri - etkin ay n_fail farki,0.0,True
+MERKEZ,olay tablosu - panel n_fail farki,0.0,True
+MERKEZ,negatif maruziyet,0.0,True
+MERKEZ,divert > kalkis (ucak-ay),0.0,True
+MERKEZ,eslestirme kaynakli ucus sayim farki,0.0,True
+MERKEZ,ay paneli - model satiri ucus farki,0.0,True
+MERKEZ,A1 satirlarinda sifir maruziyet (W/D/M),0.0,True
+MERKEZ,A1 W/D/M satir ve olay toplami birebir (farkli kombinasyon sayisi),1.0,True

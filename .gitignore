@@ -1,5 +1,7 @@
-# Ham ve ara veri büyük (≈210 MB); repoya girmez. INSTRUCTION.md'deki adımla yeniden oluşturulur.
+# Raw and intermediate data are not stored in the repository
 data/raw/
 data/processed/
+*.zip
+*.log
 __pycache__/
 *.pyc
